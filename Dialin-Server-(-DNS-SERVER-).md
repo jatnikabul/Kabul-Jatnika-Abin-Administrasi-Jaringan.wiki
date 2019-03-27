@@ -105,6 +105,7 @@ Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter.
 Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
 
 Restart Service Bind9 dan Network Interfaces
+
 `/etc/init.d/bind9 restart`
 `/etc/init.d/networking restart`
 
@@ -117,6 +118,7 @@ Jika berhasil maka hasilnya.
  `Address: 192.168.10.1#53`
  `Name   : bem.poltektedc.org`
  `Address: 192.168.10.1`
+
 Mencoba DNS Server dengan menggunakan IP Address.
 nslookup 192.168.10.1
 Jika berhasil maka hasilnya.
