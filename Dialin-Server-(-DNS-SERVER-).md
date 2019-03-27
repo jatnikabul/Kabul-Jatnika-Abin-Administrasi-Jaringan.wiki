@@ -76,17 +76,29 @@ Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter.
 # Lalu Konfigurasi File db.2
 
   `;`
+
   `; BIND reverse data file for local loopback interface`
+
   `;`
+
   `$TTL 604800`
+
   `@ IN SOA bem.poltektedc.org. root.bem.poltektedc.org. (`
+
            `1         ; Serial`
+
       `604800         ; Refresh`
+
        `86400         ; Retry`
+
      `2419200         ; Expire`
+
       `604800 )       ; Negative Cache TTL`
+
   `;`
+
   `@ IN NS bem.poltektedc.org.`
+
   `5 IN PTR bem.poltektedc.org.`
 
 # Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
@@ -96,10 +108,15 @@ Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter.
 # Sesuaikan konfigurasinya seperti dibawah.
 
  `127.0.0.1 localhost`
+
  `192.168.10.1 bem.poltektedc.org`
+
  `# The following lines are desirable for IPv6 capable hosts`
+
  `::1 localhost ip6-localhost ip6-loopback`
+
  `ff02::1 ip6-allnodes`
+
  ff02::2 ip6-allrouters
 
 Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
@@ -107,22 +124,30 @@ Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter.
 Restart Service Bind9 dan Network Interfaces
 
 `/etc/init.d/bind9 restart`
+
 `/etc/init.d/networking restart`
 
 Testing DNS Server
 Mencoba DNS Server yang telah dibuat dengan perintah nslookup.
 nslookup bem.poltektedc.org 
+
 Jika berhasil maka hasilnya.
 
  `Server : 192.168.10.1`
+
  `Address: 192.168.10.1#53`
+
  `Name   : bem.poltektedc.org`
+
  `Address: 192.168.10.1`
 
 Mencoba DNS Server dengan menggunakan IP Address.
 nslookup 192.168.10.1
+
 Jika berhasil maka hasilnya.
 
 ` Server : 192.168.10.1`
+
  `Address: 192.168.10.1#53`
+
  `1.10.168.192.in-addr.arpa name = bem.poltektedc.org.`
