@@ -43,11 +43,13 @@ Isilah kofigurasi IP Address seperti dibawah
       `type master;`
       `file "/etc/bind/db.1";`
  `};`
+
 Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
 
 Copykan file db.local ke db.1 dan db.127 ke db.2
 cp db.local db.1
 cp db.127 db.2
+
 
 Lalu Konfigurasi File db.1
 nano db.1
@@ -68,6 +70,7 @@ Lalu sesuaikan konfigurasi seperti dibawah.
   `IN A 192.168.10.1`
   `IN A 192.168.10.1`
   `www IN A 192.168.10.1`
+
 Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
 
 # Lalu Konfigurasi File db.2
@@ -85,7 +88,9 @@ Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter.
   `;`
   `@ IN NS bem.poltektedc.org.`
   `5 IN PTR bem.poltektedc.org.`
+
 # Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
+
 
 # Lalu Konfigurasi Hosts Server
 # Sesuaikan konfigurasinya seperti dibawah.
@@ -96,6 +101,7 @@ Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter.
  `::1 localhost ip6-localhost ip6-loopback`
  `ff02::1 ip6-allnodes`
  ff02::2 ip6-allrouters
+
 Sesudah itu save konfigurasinya dengan ctrl+x kemudian ketik y dan enter. 
 
 Restart Service Bind9 dan Network Interfaces
